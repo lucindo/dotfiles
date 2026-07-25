@@ -55,6 +55,8 @@ brew "gifski"
 brew "git-delta"
 # Git extension for versioning large files
 brew "git-lfs"
+# Audit git repos for secrets
+brew "gitleaks"
 # GNU version of the tar archiving utility
 brew "gnu-tar"
 # Agent multiplexer that lives in your terminal
@@ -91,6 +93,8 @@ brew "luarocks"
 brew "mactop"
 # Polyglot runtime manager (asdf rust clone)
 brew "mise"
+# Deep clean and optimize your Mac
+brew "mole"
 # Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
 # Interactive GPU process monitor
@@ -141,8 +145,6 @@ brew "yt-dlp"
 brew "zlib"
 # YAMAMOTO Mitsuharu's Mac port of GNU Emacs
 brew "railwaycat/emacsmacport/emacs-mac@29"
-# Comprehensive macOS cleanup and application uninstall tool
-brew "tw93/tap/mole"
 cask "font-blex-mono-nerd-font"
 cask "font-ibm-plex-sans-devanagari"
 cask "font-liberation-nerd-font"
@@ -151,5 +153,7 @@ cask "font-noto-sans-devanagari"
 cask "ghostty"
 # Release engineering, simplified
 cask "goreleaser/tap/goreleaser", trusted: true
+# Code quality and security for terminal workflows, scripts, and AI agents
+cask "sonarqube-cli"
 # GPU-accelerated cross-platform terminal emulator and multiplexer
 cask "wezterm@nightly"
