@@ -5,6 +5,8 @@ tap "tw93/tap", trusted: true
 brew "ack"
 # Library for manipulating PNG images
 brew "libpng"
+# Code searching, linting, rewriting
+brew "ast-grep"
 # Automatic configure script builder
 brew "autoconf"
 # Tool for generating GNU Standards-compliant Makefiles
@@ -111,6 +113,8 @@ brew "pkgconf"
 brew "pstree"
 # Steel Bank Common Lisp system
 brew "sbcl"
+# Easily detect and prevent bugs and anti-patterns in your codebase
+brew "semgrep"
 # Static analysis and lint tool, for (ba)sh scripts
 brew "shellcheck"
 # Autoformat shell script source code
