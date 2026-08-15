@@ -3,8 +3,6 @@ tap "railwaycat/emacsmacport", trusted: true
 tap "tw93/tap", trusted: true
 # Search tool like grep, but optimized for programmers
 brew "ack"
-# Library for manipulating PNG images
-brew "libpng"
 # Code searching, linting, rewriting
 brew "ast-grep"
 # Automatic configure script builder
@@ -23,10 +21,14 @@ brew "bash"
 brew "bash-completion@2"
 # Parser generator
 brew "bison"
+# Yet another cross-platform graphical process/system monitor
+brew "bottom"
 # Resource monitor. C++ version and continuation of bashtop and bpytop
 brew "btop"
 # Incredibly fast JavaScript runtime, bundler, test runner, and package manager
 brew "bun"
+# Library for manipulating PNG images
+brew "libpng"
 # Software library to render fonts
 brew "freetype"
 # Formatting tools for C, C++, Obj-C, Java, JavaScript, TypeScript
@@ -39,10 +41,6 @@ brew "coreutils"
 brew "fd"
 # Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
-# C/C++ and Java libraries for Unicode and globalization
-brew "icu4c@78"
-# OCR (Optical Character Recognition) engine
-brew "tesseract"
 # Command-line fuzzy finder written in Go
 brew "fzf"
 # GNU compiler collection
@@ -61,8 +59,12 @@ brew "git-lfs"
 brew "gitleaks"
 # GNU version of the tar archiving utility
 brew "gnu-tar"
+# C/C++ and Java libraries for Unicode and globalization
+brew "icu4c@78"
 # Agent multiplexer that lives in your terminal
 brew "herdr"
+# Client library for huggingface.co hub
+brew "hf"
 # Improved top (interactive process viewer)
 brew "htop"
 # Review-first terminal diff viewer for agent-authored changesets
@@ -97,6 +99,8 @@ brew "mactop"
 brew "mise"
 # Deep clean and optimize your Mac
 brew "mole"
+# 'traceroute' and 'ping' in a single tool
+brew "mtr"
 # Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
 # Interactive GPU process monitor
@@ -131,10 +135,14 @@ brew "stylua"
 brew "taplo"
 # Tool Command Language
 brew "tcl-tk@8", link: true
+# OCR (Optical Character Recognition) engine
+brew "tesseract"
 # Display directories as trees (with optional color/HTML output)
 brew "tree"
 # Parser generator tool
 brew "tree-sitter-cli"
+# Network diagnostic tool, inspired by mtr
+brew "trippy"
 # Generator for LS_COLORS with support for multiple color themes
 brew "vivid"
 # Executes a program periodically, showing output fullscreen
