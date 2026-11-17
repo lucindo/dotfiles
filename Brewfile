@@ -13,6 +13,8 @@ brew "automake"
 brew "aws-sam-cli"
 # Official Amazon AWS command-line interface
 brew "awscli"
+# Security-oriented static analyser for Python code
+brew "bandit"
 # GNU internationalization (i18n) and localization (l10n) library
 brew "gettext"
 # Bourne-Again SHell, a UNIX command interpreter
@@ -31,8 +33,18 @@ brew "bun"
 brew "libpng"
 # Software library to render fonts
 brew "freetype"
+# Validate CloudFormation templates against the CloudFormation spec
+brew "cfn-lint"
+# GNU compiler collection
+brew "gcc"
+# LLVM's OpenMP runtime library
+brew "libomp"
+# Prevent cloud misconfigurations during build-time for IaC tools
+brew "checkov"
 # Formatting tools for C, C++, Obj-C, Java, JavaScript, TypeScript
 brew "clang-format"
+# Statistics utility to count lines of code
+brew "cloc"
 # Cross-platform make
 brew "cmake"
 # GNU File, Shell, and Text utilities
@@ -43,10 +55,6 @@ brew "fd"
 brew "ffmpeg"
 # Command-line fuzzy finder written in Go
 brew "fzf"
-# GNU compiler collection
-brew "gcc"
-# LLVM's OpenMP runtime library
-brew "libomp"
 # GitHub command-line tool
 brew "gh"
 # Highest-quality GIF encoder based on pngquant
@@ -59,16 +67,16 @@ brew "git-lfs"
 brew "gitleaks"
 # GNU version of the tar archiving utility
 brew "gnu-tar"
-# C/C++ and Java libraries for Unicode and globalization
-brew "icu4c@78"
-# Agent multiplexer that lives in your terminal
-brew "herdr"
+# Smarter Dockerfile linter to validate best practices
+brew "hadolint"
 # Client library for huggingface.co hub
 brew "hf"
 # Improved top (interactive process viewer)
 brew "htop"
 # Review-first terminal diff viewer for agent-authored changesets
 brew "hunk"
+# C/C++ and Java libraries for Unicode and globalization
+brew "icu4c@78"
 # Image manipulation library
 brew "jpeg"
 # Lightweight and flexible command-line JSON processor
@@ -113,6 +121,8 @@ brew "opencode"
 brew "osv-scanner"
 # Package compiler and linker metadata toolkit
 brew "pkgconf"
+# PDF rendering library (based on the xpdf-3.0 code base)
+brew "poppler"
 # Show ps output as a tree
 brew "pstree"
 # Steel Bank Common Lisp system
@@ -137,12 +147,20 @@ brew "taplo"
 brew "tcl-tk@8", link: true
 # OCR (Optical Character Recognition) engine
 brew "tesseract"
+# Enables extra languages support for Tesseract
+brew "tesseract-lang"
+# Tool which checks for the support of TLS/SSL ciphers and flaws
+brew "testssl"
 # Display directories as trees (with optional color/HTML output)
 brew "tree"
 # Parser generator tool
 brew "tree-sitter-cli"
 # Network diagnostic tool, inspired by mtr
 brew "trippy"
+# Vulnerability scanner for container images, file systems, and Git repos
+brew "trivy"
+# Terminal UI OS (Terminal Multiplexer)
+brew "tuios"
 # Generator for LS_COLORS with support for multiple color themes
 brew "vivid"
 # Executes a program periodically, showing output fullscreen
