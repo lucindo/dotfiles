@@ -105,6 +105,8 @@ brew "luarocks"
 brew "mactop"
 # Polyglot runtime manager (asdf rust clone)
 brew "mise"
+# Look up records for one or more IPs/networks in one or more .mmdb databases
+brew "mmdbinspect"
 # Deep clean and optimize your Mac
 brew "mole"
 # 'traceroute' and 'ping' in a single tool
@@ -119,6 +121,8 @@ brew "ripgrep"
 brew "opencode"
 # Vulnerability scanner which uses the OSV database
 brew "osv-scanner"
+# Swiss-army knife of markup format conversion
+brew "pandoc"
 # Package compiler and linker metadata toolkit
 brew "pkgconf"
 # PDF rendering library (based on the xpdf-3.0 code base)
@@ -175,9 +179,15 @@ brew "yt-dlp"
 brew "zlib"
 # YAMAMOTO Mitsuharu's Mac port of GNU Emacs
 brew "railwaycat/emacsmacport/emacs-mac@29"
+# 3D creation suite
+cask "blender"
+# IBM Plex Mono patched with Nerd Fonts developer icons
 cask "font-blex-mono-nerd-font"
+# Neo-grotesque sans serif typeface for Devanagari and Latin
 cask "font-ibm-plex-sans-devanagari"
+# Liberation Mono patched with Nerd Fonts developer icons
 cask "font-liberation-nerd-font"
+# Sans serif typeface for Devanagari
 cask "font-noto-sans-devanagari"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
